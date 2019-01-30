@@ -7,11 +7,13 @@ They include the following features:
 | ----------------------- | -------------------------- |
 | 2D Animation            | Softfire.MonoGame.ANIM     |
 | Collision Detection     | Softfire.MonoGame.CD       |
+| Core Code               | Softfire.MonoGame.CORE     |
 | Database Access         | Softfire.MonoGame.DB       |
 | Demos                   | Softfire.MonoGame.Demos    |
 | Input/Output Controls   | Softfire.MonoGame.IO       |
 | Logging                 | Softfire.MonoGame.LOG      |
 | Networking              | Softfire.MonoGame.NTWK     |
+| Physics                 | Softfire.MonoGame.PHYS     |
 | State Management        | Softfire.MonoGame.SM       |
 | Sound Management        | Softfire.MonoGame.SND      |
 | User Interface (UI)     | Softfire.MonoGame.UI       |
